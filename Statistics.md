@@ -40,7 +40,8 @@ order by count(distinct sf) desc;
 * Get the team by flag
 
 ```SQL
-select t.id, t.name from flags f 
+select t.id, t.name 
+from flags f 
 join teams t on 
     t.id = f.team_id 
 where f.flag='<flag>';
