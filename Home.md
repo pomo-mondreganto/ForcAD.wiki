@@ -1,1 +1,1 @@
-Welcome to the ForcAD wiki!
+Welcome to the ForcAD wiki! See the page listing at the right.
