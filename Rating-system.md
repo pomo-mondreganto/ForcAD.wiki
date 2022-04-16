@@ -1,5 +1,5 @@
 Platform has a flexible rating system, you can easily replace the default in 
-[postgres stored functions](https://github.com/pomo-mondreganto/ForcAD/blob/31d43ce2cf310e92dce4fe3ed9ef22ad4da6cbe9/backend/scripts/create_functions.sql#L1) by your own brand-new one. 
+[postgres stored functions](https://github.com/pomo-mondreganto/ForcAD/tree/master/backend/scripts/create_functions.sql#L1) by your own brand-new one. 
 
 Default rating system is 
 based on Elo rating and performs quite well in practice. **game_hardness** and **inflation** configuration variables 
